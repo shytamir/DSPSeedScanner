@@ -10,6 +10,43 @@ runtime. It establishes conformance for the presentation-neutral core only.
 Its evidence excludes product approval, package replacement, other game
 builds, and modded generators.
 
+## DSP 0.10.35.29642 identity check
+
+Read-only inspection on 2026-12-04 identified DSP `0.10.35.29642`, Steam build
+`27146574` and depot manifest `2969717045468944714`. The original installed
+`Assembly-CSharp.dll` SHA-256 is
+`4B7BE590D837495F24E1FB15CC4BE5363BA9D23BD2B2B396187CF42A47B2C099`.
+Its combined generation-method SHA-256 is
+`47F9889F8F9253704B20F7EEBA0C5F7B115653938E83459F05AB0969A62DCAAC`.
+Capture reads the original PE method bodies in production order:
+`UniverseGen.CreateGalaxy`, then `PlanetData.RegenerateRawDataImmediately`,
+each preceded by its UTF-8 `DeclaringType.MethodName\n` label.
+
+The preceding static comparison verified all 572 previous and 603 current
+depot files against their Steam manifests. Against 29151, the focused inventory
+covers 1,369 records across 42 generation-related types. Galaxy, star, planet,
+terrain and vein-generation instructions remain unchanged. All 70 required
+scanner bindings remain present; 69 are unchanged, while `GameDesc.SetForNewGame`
+retains its signature and adds only the two environment-option defaults.
+Other changes in that inventory concern GameDesc options/serialization/metadata
+and factory loading of vegetation planters.
+
+All 25 prototype tables were decoded: 21, including Theme, Vein, Item, Recipe
+and Tech, are unchanged. CosmicMessage, Doodad, Model and Vege change, including
+decorations and two existing vegetation harvest/scale records. This supports
+retaining scanner logic and calibrated ranges, not a claim that all game data
+or end-to-end generated outputs are identical. Raw generation-method hashes
+change with metadata tokens while the resolved generation instructions match.
+
+Release solution and installed-game-reference plugin builds passed with zero
+warnings/errors; Core checks passed 16/16 and Runtime checks passed 98/98.
+The initial restricted build exited without source diagnostics; the builds
+passed with normal Windows SDK access and no source changes.
+The existing advisory-version fixture covers 29151. Definition `0.7.0`, cache
+schema `13`, calibrated bands and scanning behavior are unchanged. No native
+scan, recalibration, exhaustive testing, installed-game UI check or deployment
+was performed.
+
 ## DSP 0.10.35.29151 identity check
 
 Read-only inspection on 2026-10-15 identified DSP `0.10.35.29151`, Steam build

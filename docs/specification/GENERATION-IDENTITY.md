@@ -6,7 +6,7 @@ requirements, or technical evidence; it does not track status.
 
 This contract defines the inputs that DSP Seed Scanner must retain when it
 claims that generated evidence can be reproduced. The current reference is
-DSP `0.10.35.29151`, examined on 2026-10-15. Dated observations below retain
+DSP `0.10.35.29642`, examined on 2026-12-04. Dated observations below retain
 their original runtime provenance.
 
 ## Contract
@@ -26,13 +26,13 @@ Every layer requires:
 - the scanner compatibility version and the presence of any mod or runtime
   patch capable of changing generation.
 
-The current reference is DSP `0.10.35.29151`, with the retained
+The current reference is DSP `0.10.35.29642`, with the retained
 `UniverseGen.algoVersion` `20200403` and ordered theme IDs `1` through `25`.
 The original `Assembly-CSharp.dll` SHA-256 is
-`EF314425DADE51F529F184F07BE136CD3C2660A6A81515603C7226FBE7AB1D8C`.
+`4B7BE590D837495F24E1FB15CC4BE5363BA9D23BD2B2B396187CF42A47B2C099`.
 The combined method-body fingerprint is
-`D05539563D788C8271EDD11B52FBCEFE99F40C62E054D4623C4903964E8BAFC3`;
-[conformance](../CONFORMANCE.md#dsp-0103529151-identity-check) describes its capture
+`47F9889F8F9253704B20F7EEBA0C5F7B115653938E83459F05AB0969A62DCAAC`;
+[conformance](../CONFORMANCE.md#dsp-0103529642-identity-check) describes its capture
 and the limits of the static comparison supporting this identity update.
 
 For the original 2026-08-11 installation these values were DSP `0.10.34.28529`, Steam
