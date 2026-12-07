@@ -41,13 +41,13 @@ namespace DSPSeedScanner.Core
     {
         public const string ContractVersion = "0.1.0";
         public const string DefinitionVersion = "0.7.0";
-        public const string ReferenceGameVersion = "0.10.35.29642";
+        public const string ReferenceGameVersion = "0.10.35.29659";
         public const int ReferenceGalaxyAlgorithm = 20_200_403;
         public const int ReferenceStarCount = 64;
         public const string ReferenceAssemblySha256 =
-            "4B7BE590D837495F24E1FB15CC4BE5363BA9D23BD2B2B396187CF42A47B2C099";
+            "35475698C4F8212FB67E2345F1C4427C3E6953BE0AB3D049CD5AF61FCA6DF67C";
         public const string ReferenceGenerationMethodIlSha256 =
-            "47F9889F8F9253704B20F7EEBA0C5F7B115653938E83459F05AB0969A62DCAAC";
+            "425F382DA80B81B1C120279C24D72F5036076FC18750FB4BD9A64C200BB3A2B9";
         public const string ReferenceOrderedThemeIds =
             "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25";
         public const string ReferenceCombatSettingsKey =

@@ -10,6 +10,37 @@ runtime. It establishes conformance for the presentation-neutral core only.
 Its evidence excludes product approval, package replacement, other game
 builds, and modded generators.
 
+## DSP 0.10.35.29659 identity check
+
+Read-only inspection on 2026-12-07 identified DSP `0.10.35.29659`, Steam build
+`27202173` and depot manifest `8461998519002294252`. The original installed
+`Assembly-CSharp.dll` SHA-256 is
+`35475698C4F8212FB67E2345F1C4427C3E6953BE0AB3D049CD5AF61FCA6DF67C`.
+Its combined generation-method SHA-256 is
+`425F382DA80B81B1C120279C24D72F5036076FC18750FB4BD9A64C200BB3A2B9`.
+Capture reads the original PE method bodies in production order:
+`UniverseGen.CreateGalaxy`, then `PlanetData.RegenerateRawDataImmediately`,
+each preceded by its UTF-8 `DeclaringType.MethodName\n` label.
+
+The preceding static comparison verified all 603 files in each depot against
+their Steam manifests. Against 29642, all 1,369 pre-existing records in the
+focused generation inventory are unchanged; the two added records describe
+the `PlanetData.iceRadius` property and getter. All 70 required scanner binding
+definitions and all 25 decoded prototype tables are unchanged. Galaxy, star,
+planet, terrain and vein-generation instructions remain unchanged. Raw method
+fingerprints differ with metadata tokens while resolved generation instructions
+match. This supports retaining scanner logic and calibrated ranges, not a
+claim of measured end-to-end generated-output equality.
+
+Release solution and installed-game-reference plugin builds passed with zero
+warnings/errors; Core checks passed 16/16 and Runtime checks passed 98/98.
+The initial restricted build exited without source diagnostics; the builds
+passed with normal Windows SDK access and no source changes.
+The existing advisory-version fixture covers 29642. Definition `0.7.0`, cache
+schema `13`, calibrated bands and scanning behavior are unchanged. No native
+scan, recalibration, exhaustive testing, installed-game UI check or deployment
+was performed.
+
 ## DSP 0.10.35.29642 identity check
 
 Read-only inspection on 2026-12-04 identified DSP `0.10.35.29642`, Steam build
